@@ -30,6 +30,10 @@ New to the command line or the teaching server? Start with [How to compute](how-
 
 The notebooks are meant to be read and run in your own time. Each topic page explains which software you need and how to install it. Some steps (downloading the data, aligning reads) take a long time, the expected run time is mentioned in the notebooks.
 
-## Old projects
+## Examples from previous years
 
-[Old projects from former students](archive/old_examples/index.md): notebooks from previous years of the course (bulk RNA-seq, bulk ATAC-seq and single-cell ATAC-seq). They are kept as extra examples and are no longer maintained.
+- [Teacher examples](archive/old_examples/index.md): worked examples made by the teachers for previous editions of the course (bulk RNA-seq, bulk ATAC-seq and single-cell ATAC-seq).
+
+- [Student examples](archive/student_examples/index.md): projects handed in by students (bulk ATAC-seq, ChIP-seq and motif analysis, single-cell RNA-seq, single-cell ATAC-seq and spatial transcriptomics), to show what a finished project can look like.
+
+Both are kept as extra examples and are no longer maintained.

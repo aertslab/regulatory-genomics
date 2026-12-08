@@ -98,7 +98,7 @@ project:
         - file: topics/enhancer-code/part_1_regulatory_code.ipynb
         - file: topics/enhancer-code/part_2_enhancer_design.ipynb
 
-    # Old projects from former students
+    # Teacher examples from previous years
     - file: archive/old_examples/index.md
       children:
         - file: archive/old_examples/bulk_RNA_seq_part_1.ipynb
@@ -109,6 +109,32 @@ project:
         - file: archive/old_examples/ATAC-seq_doxorubicin.ipynb
         - file: archive/old_examples/ATAC-seq_nutlin.ipynb
         - file: archive/old_examples/pycistopic_tutorial_PBMCs.ipynb
+
+    # Student examples from previous years
+    - file: archive/student_examples/index.md
+      children:
+        - file: archive/student_examples/ATAC_s1.ipynb
+          title: "ATAC-seq: APOE isoforms"
+        - file: archive/student_examples/ATAC_s2.ipynb
+          title: Bulk ATAC-seq of activated T cells
+        - file: archive/student_examples/ChIP_seq.ipynb
+          title: "ChIP-seq: FOXA2 and ASCL1"
+        - file: archive/student_examples/Motif_analysis.ipynb
+          title: "Motif analysis: FOXA2 and ASCL1"
+        - file: archive/student_examples/scRNA_s3.ipynb
+          title: scRNA-seq of PBMCs
+        - file: archive/student_examples/scRNA_s1.ipynb
+          title: scRNA-seq part I
+        - file: archive/student_examples/scRNA_s2.ipynb
+          title: Neutrophils in Alzheimer's disease
+        - file: archive/student_examples/scATAC_s2.ipynb
+          title: scATAC-seq of PBMCs
+        - file: archive/student_examples/scATAC_s1.ipynb
+          title: "Task 1: scRNA-seq"
+        - file: archive/student_examples/CREsted.ipynb
+          title: "Task 2: scATAC-seq and CREsted"
+        - file: archive/student_examples/Spatial.ipynb
+          title: Stereo-seq of the prefrontal cortex in AD
 
 
 site:

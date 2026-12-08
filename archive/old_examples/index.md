@@ -1,6 +1,8 @@
-# Old projects from former students
+# Teacher examples
 
-These notebooks were made in previous years of the course. They are kept as extra examples of complete analyses, but they are **no longer maintained**: paths, software versions and data locations may be outdated, so they will probably not run as is.
+These notebooks were made by the teachers for previous editions of the course. They are kept as extra worked examples of complete analyses, but they are **no longer maintained**: paths, software versions and data locations may be outdated, so they will probably not run as is.
+
+For projects made by students, see the [student examples](../student_examples/index.md).
 
 ## Bulk RNA-seq: p53 activation in MCF-7 cells
 
